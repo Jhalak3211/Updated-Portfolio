@@ -42,7 +42,7 @@ export const Contact = () => {
     <footer id="contact" className={styles.container}>
       <div className={styles.text}>
         <h2>Contact</h2>
-        <p>I'd love to hear from you! Please fill out the form or use the links below.</p>
+        <p>I'd love to hear your feedback! Please fill out the form or use the links below.</p>
       </div>
 
       <div className={styles.formSection}>
