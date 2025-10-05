@@ -1,5 +1,9 @@
 [
   {
+    "title": "Node",
+    "imageSrc": "node.png"
+  },
+  {
     "title": "MongoDB",
     "imageSrc": "mongodb.png"
   },
